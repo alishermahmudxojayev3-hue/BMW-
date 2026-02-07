@@ -1,0 +1,1057 @@
+   *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    transition: .5s;
+}
+
+.container{
+    max-width: 1400px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+    position: relative;
+    z-index: 5;
+}
+
+.header{
+    height: 100vh;
+    background-image: url('./bmw1.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+}
+
+/* body{
+    background-image: url('./images/header__bg.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+} */
+
+.header::after{
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+    background-color: rgba(0, 0, 0, 0.476);
+    z-index: 0;
+}
+
+.nav__bar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px 0;
+}
+
+.list{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.logo{
+    color: white;
+    font-weight: 800;
+    font-size: 28px;
+}
+
+.list__link{
+    font-size: 18px;
+    font-weight: 500;
+    color: white;
+}
+
+.header__info{
+    margin-top: 50px;
+    height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.title{
+    font-size: 56px;
+    color: white;
+    letter-spacing: 2px;
+}
+
+.text{
+    font-size: 24px;
+    color: white;
+}
+
+.btns{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.btns button{
+    padding: 8px 20px;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    border: none;
+}
+
+.btns>button:nth-child(1){
+    background-color: orange;
+}
+
+
+main{
+    padding: 100px 0;
+    background-color: black;
+}
+
+.menu__list{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 50px;
+}
+
+.menu__link{
+    padding: 8px 20px;
+    border-radius: 38px;
+    font-size: 18px;
+    cursor: pointer;
+    color: white;
+    background-color: transparent;
+}
+
+.menu__link:hover{
+    background: #faaa41;
+    background: linear-gradient(90deg,rgba(250, 170, 65, 1) 0%, rgb(255, 77, 0) 100%);
+    color: black;
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 300px;
+    align-items: center;
+    color: white;
+    box-shadow: 5px 5px 15px rgb(242, 171, 40);
+    padding: 15px;
+    border-radius: 15px;
+    background-color: black;
+}
+
+.card img{
+    width: 50%;
+}
+
+.card h3{
+    font-size: 24px;
+}
+
+.card p{
+    font-size: 20px;
+    padding: 0 20px;
+}
+
+.price{
+    font-size: 24px;
+}
+
+.card button{
+    padding: 8px 20px;
+    border-radius: 38px;
+    font-size: 18px;
+    cursor: pointer;
+    background: #faaa41;
+    background: linear-gradient(90deg,rgba(250, 170, 65, 1) 0%, rgb(255, 77, 0) 100%);
+    color: black;
+}
+
+.foods{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 0;
+}
+.main-content {
+    min-height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1c1c1c 0%, #2d2d2d 100%);
+    color: white;
+    padding: 40px 20px;
+}
+
+.main-content h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    font-weight: 300;
+    letter-spacing: 2px;
+}
+
+.main-content p {
+    font-size: 1.2rem;
+    font-style: italic;
+    color: #1c69d4;
+}
+
+/* BMW Footer Styles */
+.bmw-footer {
+    background: linear-gradient(to bottom, #1a1a1a 0%, #0a0a0a 100%);
+    color: #ffffff;
+    padding: 60px 0 0 0;
+}
+
+.footer-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Footer Top Section */
+.footer-top {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+    padding-bottom: 50px;
+    border-bottom: 1px solid #333;
+}
+
+.footer-column h3 {
+    color: #1c69d4;
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.footer-column h3::after {
+ 
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 40px;
+    height: 2px;
+}
+
+.footer-column ul {
+    list-style: none;
+}
+
+.footer-column ul li {
+    margin-bottom: 12px;
+}
+
+.footer-column ul li a {
+    color: #cccccc;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    transition: all 0.3s ease;
+    font-size: 0.95rem;
+}
+
+.footer-column ul li a i {
+    margin-right: 8px;
+    font-size: 0.7rem;
+    color: #1c69d4;
+    transition: transform 0.3s ease;
+}
+
+.footer-column ul li a:hover {
+    color: #1c69d4;
+    padding-left: 5px;
+}
+
+.footer-column ul li a:hover i {
+    transform: translateX(3px);
+}
+
+/* Contact Info */
+.contact-info {
+    margin-bottom: 25px;
+}
+
+.contact-info p {
+    color: #cccccc;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    font-size: 0.95rem;
+}
+
+.contact-info p i {
+    color: #1c69d4;
+    margin-right: 12px;
+    width: 20px;
+}
+
+/* Social Media Icons */
+.social-media {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.social-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #2a2a2a;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    border: 1px solid #333;
+}
+
+.social-icon:hover {
+    background: #1c69d4;
+    border-color: #1c69d4;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(28, 105, 212, 0.4);
+}
+
+/* Newsletter Section */
+.newsletter-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 40px 0;
+    border-bottom: 1px solid #333;
+    flex-wrap: wrap;
+}
+
+.newsletter-content h3 {
+    color: #1c69d4;
+    font-size: 1.5rem;
+    margin-bottom: 8px;
+    font-weight: 400;
+}
+
+.newsletter-content p {
+    color: #999;
+    font-size: 0.95rem;
+}
+
+.newsletter-form {
+    display: flex;
+    gap: 10px;
+    flex: 1;
+    max-width: 500px;
+}
+
+.newsletter-form input {
+    flex: 1;
+    padding: 14px 20px;
+    background: #2a2a2a;
+    border: 1px solid #444;
+    color: #fff;
+    border-radius: 4px;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+}
+
+.newsletter-form input:focus {
+    outline: none;
+    border-color: #1c69d4;
+    background: #333;
+}
+
+.newsletter-form input::placeholder {
+    color: #777;
+}
+
+.newsletter-form button {
+    padding: 14px 30px;
+    background: #1c69d4;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    letter-spacing: 0.5px;
+}
+
+.newsletter-form button:hover {
+    background: #1557b8;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(28, 105, 212, 0.4);
+}
+
+/* Footer Bottom */
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 0;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-bottom-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.bmw-logo .logo-circle {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #1c69d4 0%, #0d4a91 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid #2a2a2a;
+    box-shadow: 0 4px 15px rgba(28, 105, 212, 0.3);
+}
+
+.bmw-logo .logo-circle span {
+    color: #fff;
+    font-weight: bold;
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+}
+
+.footer-bottom-left p {
+    color: #999;
+    font-size: 0.9rem;
+}
+
+.footer-bottom-right {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.footer-bottom-right a {
+    color: #999;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
+}
+
+.footer-bottom-right a:hover {
+    color: #1c69d4;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .footer-top {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .main-content h1 {
+        font-size: 2.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .main-content h1 {
+        font-size: 2rem;
+    }
+    
+    .footer-top {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .newsletter-section {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .newsletter-form {
+        width: 100%;
+        max-width: 100%;
+    }
+    
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 25px;
+    }
+    
+    .footer-bottom-left {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .footer-bottom-right {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .bmw-footer {
+        padding: 40px 0 0 0;
+    }
+    
+    .footer-container {
+        padding: 0 15px;
+    }
+    
+    .newsletter-form {
+        flex-direction: column;
+    }
+    
+    .newsletter-form button {
+        width: 100%;
+    }
+    
+    .social-media {
+        justify-content: flex-start;
+    }
+}
+
+/* Animations */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.footer-column {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+.footer-column:nth-child(1) { animation-delay: 0.1s; }
+.footer-column:nth-child(2) { animation-delay: 0.2s; }
+.footer-column:nth-child(3) { animation-delay: 0.3s; }
+.footer-column:nth-child(4) { animation-delay: 0.4s; }
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-circle {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #1c69d4 0%, #0d4a91 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid #2a2a2a;
+    box-shadow: 0 4px 15px rgba(28, 105, 212, 0.4);
+}
+
+.logo-circle span {
+    color: #fff;
+    font-weight: bold;
+    font-size: 1.3rem;
+    letter-spacing: 1px;
+}
+
+.logo h2 {
+    color: #1c69d4;
+    font-size: 1.1rem;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.nav ul li a:hover {
+    color: #1c69d4;
+}
+
+.nav ul li a i {
+    font-size: 0.9rem;
+}
+
+/* Main Content */
+.main {
+    padding: 60px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 3rem;
+    color: #fff;
+    margin-bottom: 20px;
+    font-weight: 300;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.section-subtitle {
+    font-size: 2rem;
+    color: #1c69d4;
+    margin-bottom: 30px;
+    font-weight: 300;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+/* Menu Section */
+.menu {
+    margin-bottom: 80px;
+}
+
+.menu__list {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    list-style: none;
+    margin-bottom: 50px;
+    flex-wrap: wrap;
+}
+
+.menu__link {
+    display: inline-block;
+    padding: 12px 30px;
+    background: #2a2a2a;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+    font-size: 1rem;
+    border: 2px solid transparent;
+}
+
+.menu__link:hover,
+.menu__link.active {
+    background: #1c69d4;
+    border-color: #1c69d4;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 20px rgba(28, 105, 212, 0.5);
+}
+
+/* Foods/Cards Grid */
+.foods {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-bottom: 80px;
+}
+
+.foods2,
+.foods3 {
+    margin-top: 60px;
+}
+
+/* Card Styles */
+.card {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.4s ease;
+    border: 2px solid #333;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(28, 105, 212, 0.4);
+    border-color: #1c69d4;
+}
+
+.card-image {
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+    position: relative;
+    background: #0a0a0a;
+}
+
+.card-image::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, transparent 0%, rgba(0,0,0,0.7) 100%);
+}
+
+.card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.card:hover .card-image img {
+    transform: scale(1.1);
+}
+
+.card h3 {
+    padding: 20px 20px 10px;
+    font-size: 1.5rem;
+    color: #fff;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+
+.card p {
+    padding: 0 20px 15px;
+    color: #999;
+    font-size: 0.95rem;
+}
+
+.specs {
+    padding: 0 20px 15px;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.specs span {
+    background: #0a0a0a;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    color: #1c69d4;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.specs span i {
+    font-size: 0.9rem;
+}
+
+.price {
+    padding: 15px 20px;
+    border-top: 1px solid #333;
+    border-bottom: 1px solid #333;
+}
+
+.price span {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #1c69d4;
+    letter-spacing: 1px;
+}
+
+.price sup {
+    font-size: 1.2rem;
+    vertical-align: super;
+}
+
+.card button {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(135deg, #1c69d4 0%, #0d4a91 100%);
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.card button:hover {
+    background: linear-gradient(135deg, #0d4a91 0%, #1c69d4 100%);
+    box-shadow: 0 5px 20px rgba(28, 105, 212, 0.5);
+}
+
+.card button i {
+    font-size: 1rem;
+}
+
+/* Footer Styles */
+.bmw-footer {
+    background: linear-gradient(to bottom, #0a0a0a 0%, #000000 100%);
+    color: #ffffff;
+    padding: 60px 0 0 0;
+    margin-top: 80px;
+    border-top: 3px solid #1c69d4;
+}
+
+.footer-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer-top {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+    padding-bottom: 50px;
+    border-bottom: 1px solid #333;
+}
+
+.footer-column h3 {
+    color: #1c69d4;
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.footer-column h3::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 40px;
+    height: 2px;
+    background: #1c69d4;
+}
+
+.footer-column ul {
+    list-style: none;
+}
+
+.footer-column ul li {
+    margin-bottom: 12px;
+}
+
+.footer-column ul li a {
+    color: #cccccc;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    transition: all 0.3s ease;
+    font-size: 0.95rem;
+}
+
+.footer-column ul li a i {
+    margin-right: 8px;
+    font-size: 0.7rem;
+    color: #1c69d4;
+    transition: transform 0.3s ease;
+}
+
+.footer-column ul li a:hover {
+    color: #1c69d4;
+    padding-left: 5px;
+}
+
+.footer-column ul li a:hover i {
+    transform: translateX(3px);
+}
+
+.contact-info {
+    margin-bottom: 25px;
+}
+
+.contact-info p {
+    color: #cccccc;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    font-size: 0.95rem;
+}
+
+.contact-info p i {
+    color: #1c69d4;
+    margin-right: 12px;
+    width: 20px;
+}
+
+.social-media {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.social-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #2a2a2a;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    border: 1px solid #333;
+}
+
+.social-icon:hover {
+    background: #1c69d4;
+    border-color: #1c69d4;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(28, 105, 212, 0.4);
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 0;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-bottom-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-bottom-left p {
+    color: #999;
+    font-size: 0.9rem;
+}
+
+.footer-bottom-right {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.footer-bottom-right a {
+    color: #999;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
+}
+
+.footer-bottom-right a:hover {
+    color: #1c69d4;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .section-title {
+        font-size: 2.5rem;
+    }
+
+    .section-subtitle {
+        font-size: 1.8rem;
+    }
+
+    .foods {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .header__content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav ul {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .section-title {
+        font-size: 2rem;
+    }
+
+    .section-subtitle {
+        font-size: 1.5rem;
+    }
+
+    .menu__list {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .foods {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-top {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .footer-bottom-right {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo-circle {
+        width: 50px;
+        height: 50px;
+    }
+
+    .logo-circle span {
+        font-size: 1.1rem;
+    }
+
+    .logo h2 {
+        font-size: 0.9rem;
+    }
+
+    .section-title {
+        font-size: 1.8rem;
+    }
+
+    .card h3 {
+        font-size: 1.3rem;
+    }
+
+    .price span {
+        font-size: 1.7rem;
+    }
+}
+
+/* Animations */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card {
+    animation: fadeInUp 0.6s ease-out;
+}
